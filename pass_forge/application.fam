@@ -1,0 +1,10 @@
+App(
+    appid="pass_forge",
+    name="PassForge",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="pass_forge_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_description="Generatore TRNG anti-ambiguita, Passphrase IT e USB IT/US",
+    fap_version="2.0",
+)
