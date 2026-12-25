@@ -77,7 +77,7 @@ To deploy and launch directly on a USB-connected Flipper Zero (close qFlipper fi
 ufbt launch
 ```
 
-Pre-built `.fap` binaries matching the target API version are also published in the [**Releases**](https://github.com/YOUR-USERNAME/flipper-zero-tools/releases) section.
+Pre-built `.fap` binaries matching the target API version are also published in the [**Releases**](https://github.com/mattiapertusati/flipper-zero-tools/releases) section.
 
 ## Disclaimer
 
