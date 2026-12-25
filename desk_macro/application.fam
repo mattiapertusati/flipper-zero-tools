@@ -1,0 +1,10 @@
+App(
+    appid="desk_macro",
+    name="Desk Macro Deck",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="desk_macro_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_description="Stream Deck USB a 4 profili con repeat e macro da microSD",
+    fap_version="2.0",
+)
