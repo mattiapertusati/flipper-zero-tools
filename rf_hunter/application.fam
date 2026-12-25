@@ -1,0 +1,10 @@
+App(
+    appid="rf_hunter",
+    name="RF Signal Hunter",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rf_hunter_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_description="Scanner Sub-GHz, Auto-Freeze e Logger RSSI su microSD",
+    fap_version="2.0",
+)
