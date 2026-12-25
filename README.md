@@ -82,3 +82,7 @@ Pre-built `.fap` binaries matching the target API version are also published in 
 ## Disclaimer
 
 All tools in this repository are developed strictly for educational purposes, personal productivity, and passive diagnostics on authorized devices and environments.
+
+## License
+
+This project is released under the [MIT License](./LICENSE).
