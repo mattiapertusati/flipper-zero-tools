@@ -64,7 +64,7 @@ ufbt update
 Clone the repository and build any application from its directory:
 
 ```bash
-git clone [https://github.com/mattiapertusati/flipper-zero-tools.git](https://github.com/mattiapertusati/flipper-zero-tools.git)
+git clone https://github.com/mattiapertusati/flipper-zero-tools.git
 cd flipper-zero-tools/pass_forge   # or desk_macro / rf_hunter
 ufbt
 ```
