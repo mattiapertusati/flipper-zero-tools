@@ -1,0 +1,16 @@
+# Toolchain e SDK locale uFBT
+.ufbt/
+
+# File compilati e cartelle generate da ufbt
+**/dist/
+**/build/
+**/.vscode/
+*.fap
+*.elf
+*.o
+*.d
+compile_commands.json
+
+# File di sistema Windows
+Thumbs.db
+Desktop.ini
