@@ -1,0 +1,10 @@
+App(
+    appid="net_soc",
+    name="NetSOC Toolkit",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="net_soc_app",
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_description="CCNA CIDR/VLSM calc, 48+ SOC ports, TCP flags & TRNG drill",
+    fap_version="2.0",
+)
