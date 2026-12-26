@@ -11,6 +11,7 @@ Every tool in this repository is built around practical workstation security, de
 | [**PassForge**](./pass_forge/README.md) | Security Utility | Offline hardware-TRNG password & passphrase generator with IT/US USB HID auto-typer and RAM wiping | `furi_hal_random` (TRNG), `usb_hid`, `gui`, `notification` |
 | [**Desk Macro Deck**](./desk_macro/README.md) | Productivity | 4-profile USB HID macro deck with continuous key repeat and editable SD card keymaps (`macros.txt`) | `usb_hid` (Consumer & Keyboard), `storage`, `gui` |
 | [**RF Signal Hunter**](./rf_hunter/README.md) | Passive RF Telemetry | Multi-band Sub-GHz RSSI monitor (`433/868/315/915 MHz`), Auto-Scan, Auto-Freeze trigger, and RTC-timestamped SD logger | `subghz_devices` (CC1101 RX-only), `furi_hal_rtc`, `storage`, `furi_hal_speaker` |
+| [**NetSOC Toolkit**](./net_soc/README.md) | Networking / SOC | IPv4 CIDR/VLSM calculator, 48+ SOC/CCNA port reference (SD-extensible), 8-bit TCP flag decoder, and hardware-TRNG flash drill | `furi_hal_random` (TRNG), `furi_hal_rtc`, `storage`, `gui` |
 
 ## Engineering & Security Highlights
 
